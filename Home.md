@@ -15,7 +15,6 @@ The basic idea behind to make any structure earthquake resistant is use of speci
 The basic thing that was kept in mind for designing the truss is that it should not failed when both horizontal (earthquake waves) and vertical (dead and live load) forces are applied to it. There are several designs of truss designs which can sustain both loads like:
 X Truss
 K Truss any many others
-
 To make inner duct two frames are made:
 Outer frame:
 
@@ -38,12 +37,10 @@ Axial Force Diagram under Earthquake Load :
 Displacement under Earthquake Load:
 
 
-Base Isolation Method
-
+### Base Isolation Method
 In base isolation method the superstructure is not directly connected to the ground through footings but some elastic materials or springs are attached between the ground footing and superstructure. In our structure it is achieved by using rubber bands which connect the base and superstructure through hooks attached to both of them. Rubber bands dampen the motion created due to earthquake and hence it doesn’t move due to earthquake.
 
-Material Used
-
+### Material Used
 Following materials are used for making the entire structure:
 Popsicle Sticks (For making truss)
 Plywood  (Used as floors and base)
@@ -53,7 +50,7 @@ Hooks (As a means to attach rubber bands)
 
 
 
-Construction Process 
+## Construction Process 
 
 Column
 
