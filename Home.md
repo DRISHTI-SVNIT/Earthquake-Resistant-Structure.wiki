@@ -92,7 +92,8 @@ Hooks are added to sides for attaching rubber bands
 
 ### Software Files:
 
-All software files in which the structure is made is provided below:  
+All Software files are present in the code section of GitHub.
+Also links to individual files are provided below:
 * Auto CAD :   
          [With Materials](https://drive.google.com/open?id=0B1oaSBOhxYpOaGpGZjFkNVRzQWs)   
          [Without Materials](https://drive.google.com/open?id=0B1oaSBOhxYpOeTNMZTRyVVFiNG8)   
